@@ -600,6 +600,7 @@ export const friendlyDescriptions: Record<string, string> = {
   left_stick_curve: 'Quadratic gives finer precision on small stick movements.',
   right_stick_sensitivity: 'Adjusts right stick speed. Below 100% caps turn speed.',
   right_stick_curve: 'Quadratic gives finer precision on small stick movements.',
+  perf_overlay: 'Type of the F9 performance overlay: simple keeps the frame rate and 1% low; full adds the graph, GPU, CPU and memory rows.',
   gamma: '',
   scaling_mode: 'Sets the render resolution when upscaling is off.',
   taa: 'Smooths jagged edges over several frames.',
