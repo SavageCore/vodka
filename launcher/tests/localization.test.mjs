@@ -373,6 +373,7 @@ test('Display groups the F9 type with its size and translates both labels', asyn
     assert.ok(catalog[settingCopy.perf_overlay.label], code)
     assert.ok(catalog['Simple'], code)
     assert.ok(catalog[friendlyDescriptions.panel_scale]?.includes('F9'), code)
+    assert.ok(catalog[friendlyDescriptions.perf_overlay]?.includes('F9'), code)
   }
 })
 
